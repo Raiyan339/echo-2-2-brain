@@ -6,9 +6,9 @@ import google.generativeai as genai
 app = FastAPI()
 
 # ১. জেমিনি এআই সেটআপ (এটি রেন্ডারের এনভায়রনমেন্ট থেকে এপিআই কী নেবে)
-api_key = os.environ.get("GEMINI_API_KEY")
+api_key = os.environ.get("AIzaSyCL2KTskV8AZRWRP8_ND5kE-Qs_9Qo0owk")
 genai.configure(api_key=api_key)
-model = genai.GenerativeModel('gemini-1.5-flash')
+model = genai.GenerativeModel('gemini-3-flash-preview')
 
 @app.get("/")
 def home():
